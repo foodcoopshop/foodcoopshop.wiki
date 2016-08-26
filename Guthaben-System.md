@@ -1,0 +1,11 @@
+## So funktioniert das Guthaben-System
+
+![](https://www.foodcoopshop.com/files/kcfinder/pages/images/guthaben-1.png)
+
+![](https://www.foodcoopshop.com/files/kcfinder/pages/images/guthaben-2.png)
+
+Alle Bestellungen scheinen dann bei jedem Mitglied im Menüpunkt "Guthaben" auf, ebenso die eingezahlten Guthaben und Pfand. Ganz oben in der Liste steht der aktuelle Kontostand. Jeden Freitag wird automatisch eine Erinnerungs-Mail an jene Mitglieder versendet, deren Kontostand negativ ist. Mitglieder, die einen positiven Kontostand haben, werden nicht benachrichtigt.
+
+Es kann ein Bestelllimit angegeben werden, ab dem nicht mehr bestellt werden kann (z.B. - € 100,00).
+
+Welche Mitglieder im Minus sind, sehen alle Admins unter "Aktivitäten", Filter setzen auf "Cronjob: Guthaben überprüfen". Superadmins finden unter "Finanzberichte" eine Möglichkeit, Buchungen auf dem Bankkonto mit den eingezahlten Beträgen zu vergleichen. So können eventuelle Fehlbuchungen korrigiert werden.
