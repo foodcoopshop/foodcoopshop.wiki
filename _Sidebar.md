@@ -1,1 +1,0 @@
-[www.foodcoopshop.com](https://www.foodcoopshop.com)
