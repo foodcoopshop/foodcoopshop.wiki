@@ -1,1 +1,1 @@
-[www.foodcoopshop.com](https://www.foodcoopshop.com)
+Weitere Informationen zum FoodCoopShop unter [www.foodcoopshop.com](https://www.foodcoopshop.com)
