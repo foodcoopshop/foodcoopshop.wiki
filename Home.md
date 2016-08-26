@@ -1,1 +1,1 @@
-Welcome to the foodcoopshop wiki!
+willkommen beim FoodCoopShop-Wiki!
