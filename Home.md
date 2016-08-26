@@ -1,1 +1,1 @@
-willkommen beim FoodCoopShop-Wiki!
+Willkommen beim FoodCoopShop-Wiki!
