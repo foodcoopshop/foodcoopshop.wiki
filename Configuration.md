@@ -21,10 +21,15 @@ FoodCoopShop is highly customizable to satisfy the demands of the broad variety 
 * any credentials need to be put in [credentials.php](Config/credentials.default.php), rename the file to credentials.php
 * some configuration is already based in the database and can be changed here: /admin/configurations (superadmin privileges required)
 
-
 ## Virtual host
 * Your virutal host should end with ".dev", to automatically recognize dev environment and set the correct debug mode.
 * The host's document root must point to /webroot
+
+## Prepare the first user account: (superadmin privileges, active)
+* Open the url www.yourhost.com/anmelden and register with your personal email address (down below at "Mitgliedskonto erstellen")
+* After the successful registration go to your database (e.g. PhpMyAdmin) and open the table "fcs_customers". There should be exactly one record (with your email address). Change the field "id_default_group" from 3 to 5
+* Additionally change the field "active" from 0 to 1, then open www.yourhost.com/neues-passwort-anfordern, type in your email address and press "Senden"
+* Now you are ready to login as a superadmin.
 
 ## Cronjobs
 * The cronjobs are located in [Console/Command](../blob/master/Console/Command)
