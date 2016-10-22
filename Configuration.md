@@ -13,8 +13,8 @@ Once the database setup is complete, import [the clean database dump](../blob/ma
 ## Configuring FoodCoopShop
 FoodCoopShop is highly customizable to satisfy the demands of the broad variety of foodcoops.
 
-* the default configuration is found in [app.config.php](Config/app.config.php).
-* you can override the default configuration in [custom.config.php](Config/custom.config.default.php), rename this file to custom.config.php
+* the default configuration is found in [app.config.php](../blob/master/Config/app.config.php).
+* you can override the default configuration in [custom.config.php](../blob/master/Config/custom.config.default.php), rename this file to custom.config.php
 * any credentials need to be put in [credentials.php](Config/credentials.default.php), rename the file to credentials.php
 * some configuration is already based in the database and can be changed here: /admin/configurations (superadmin privileges required)
 
@@ -24,7 +24,7 @@ FoodCoopShop is highly customizable to satisfy the demands of the broad variety 
 * The host's document root must point to /webroot
 
 ## Cronjobs
-* The cronjobs are located in [Console/Command](Console/Command)
+* The cronjobs are located in [Console/Command](../blob/master/Console/Command)
 * Example call to run the weekly sending of order lists: `bash cake SendOrderLists`
 
 ## Unit Tests
