@@ -36,7 +36,7 @@ FoodCoopShop is highly customizable to satisfy the demands of the broad variety 
 * Example call to run the weekly sending of order lists:
 
 ```
-$ bash cake SendOrderLists
+$ bash cake Console/SendOrderLists
 ```
 
 ## Unit Tests
