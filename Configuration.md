@@ -1,5 +1,5 @@
 ## Installation
-The installation details can be found [here](../blob/master/readme.md)
+The installation details can be found [here](../blob/master/README.md)
 
 ## Database and email setup
 Please use the documentation of CakePHP 
