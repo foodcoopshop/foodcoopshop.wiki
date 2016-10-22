@@ -5,7 +5,7 @@ Please use the documentation of CakePHP
 * Once you created a user with superadmin privileges, you can test your email configuration by accessing /admin/configurations/sendTestEmail
 
 ## Importing the database dump
-Once the database setup is complete, import [the clean database dump](../Config/sql/_installation/clean-db-dump.sql)
+Once the database setup is complete, import [the clean database dump](../blog/master/Config/sql/_installation/clean-db-dump.sql)
 
 ## Changing security keys
 * Open your domain (e.g. www.yourfoodcoop.com) in a browser and follow the steps to change your security keys (app.cookieKey, Security.salt and Security.cipherSeed need to be changed in your custom.config.php
