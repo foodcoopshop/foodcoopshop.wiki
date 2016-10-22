@@ -14,7 +14,7 @@ Once the database setup is complete, import [the clean database dump](../blob/ma
 FoodCoopShop is highly customizable to satisfy the demands of the broad variety of foodcoops.
 
 * the default configuration is found in [app.config.php](../blob/master/Config/app.config.php).
-* you can override the default configuration in [custom.config.php](../blob/master/Config/custom.config.default.php), rename this file to custom.config.php
+* you can override the default configuration in [custom.config.default.php](../blob/master/Config/custom.config.default.php), rename this file to custom.config.php
 * any credentials need to be put in [credentials.php](Config/credentials.default.php), rename the file to credentials.php
 * some configuration is already based in the database and can be changed here: /admin/configurations (superadmin privileges required)
 
