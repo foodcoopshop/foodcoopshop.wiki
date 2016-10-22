@@ -1,3 +1,6 @@
+## Installation
+The installation details can be found [here](../blob/master/readme.md)
+
 ## Database and email setup
 Please use the documentation of CakePHP 
 * [Cake's database documentation](http://book.cakephp.org/2.0/en/development/configuration.html) 
