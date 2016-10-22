@@ -33,7 +33,11 @@ FoodCoopShop is highly customizable to satisfy the demands of the broad variety 
 
 ## Cronjobs
 * The cronjobs are located in [Console/Command](../blob/master/Console/Command)
-* Example call to run the weekly sending of order lists: `bash cake SendOrderLists`
+* Example call to run the weekly sending of order lists:
+
+```
+`bash cake SendOrderLists`
+```
 
 ## Unit Tests
 * To run the unit tests, create a second database on your computer and add a test database to your database.php. Please follow [Cake's testing documentation](http://book.cakephp.org/2.0/en/development/testing.html)
