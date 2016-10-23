@@ -44,5 +44,5 @@ $ bash cake Console/SendOrderLists
 ## Unit Tests
 * To run the unit tests, create a second database on your computer and add a test database to your database.php. Please follow [Cake's testing documentation](http://book.cakephp.org/2.0/en/development/testing.html)
 * The tests can be run in the console or the web interface: www.yourdomain.com/test.php
-* Both default and test database configuration need to point to the test database!
+* When you run tests that require database access, **both default and test database (in your database.php) need to point to the test database!**
 
