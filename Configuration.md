@@ -1,7 +1,7 @@
 ## Installation
 The project's [README.md](../blob/master/README.md) explains the installation.
 
-## Virtual host
+## Document Root / Virtual Host
 * Your virutal host should end with ".dev", to automatically recognize dev environment and set the correct debug mode.
 * The host's document root must point to /webroot
 
