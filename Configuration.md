@@ -17,6 +17,9 @@ Once the database setup is complete, import [the clean database dump](../blob/ma
 * Use [Cake's email documentation](http://book.cakephp.org/2.0/en/core-utility-libraries/email.html) for more information
 * Once you created a user with superadmin privileges, you can test your email configuration by accessing /admin/configurations/sendTestEmail
 
+## Credentials
+* Rename [credentials.default.php](../blob/master/Config/credentials.default.php) to credentials.php and change the configuration
+
 ## Changing security keys
 * Open your domain (e.g. www.yourfoodcoop.com) in a browser and follow the steps to change your security keys:  app.cookieKey, Security.salt and Security.cipherSeed need to be changed in your custom.config.php
 
