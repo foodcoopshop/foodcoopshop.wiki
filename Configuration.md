@@ -1,10 +1,11 @@
 ## Installation
 The project's [README.md](../blob/master/README.md) explains the installation.
 
-## Database and email setup
+## Database configuration
 * Rename [database.default.php](../blob/master/database.default.php) to database.php and change the configuration to your database settings
 * Use [Cake's database documentation](http://book.cakephp.org/2.0/en/development/configuration.html) for more information
 
+## Email configuration
 * Rename [email.default.php](../blob/master/email.default.php) to email.php and change the configuration to your email settings
 * Use [Cake's email documentation](http://book.cakephp.org/2.0/en/core-utility-libraries/email.html) for more information
 * Once you created a user with superadmin privileges, you can test your email configuration by accessing /admin/configurations/sendTestEmail
