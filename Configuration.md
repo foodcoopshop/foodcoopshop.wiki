@@ -6,14 +6,14 @@ The project's [README.md](../blob/master/README.md) explains the installation.
 * The host's document root must point to /webroot
 
 ## Database configuration
-* Rename [database.default.php](../blob/master/database.default.php) to database.php and change the configuration to your database settings
+* Rename [database.default.php](../blob/master/Config/database.default.php) to database.php and change the configuration to your database settings
 * Use [Cake's database documentation](http://book.cakephp.org/2.0/en/development/configuration.html) for more information
 
 ## Importing the database dump
 Once the database setup is complete, import [the clean database dump](../blob/master/Config/sql/_installation/clean-db-dump.sql)
 
 ## Email configuration
-* Rename [email.default.php](../blob/master/email.default.php) to email.php and change the configuration to your email settings
+* Rename [email.default.php](../blob/master/Config/email.default.php) to email.php and change the configuration to your email settings
 * Use [Cake's email documentation](http://book.cakephp.org/2.0/en/core-utility-libraries/email.html) for more information
 * Once you created a user with superadmin privileges, you can test your email configuration by accessing /admin/configurations/sendTestEmail
 
