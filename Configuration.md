@@ -46,3 +46,9 @@ $ bash cake Console/SendOrderLists
 * The tests can be run in the console or the web interface: www.yourdomain.com/test.php
 * When you run tests that require database access, **both default and test database (in your database.php) need to point to the test database!**
 
+## Compress assets
+If the debug level is set to 0 (production mode), and you made changes to your assets defined in assets_compress.ini, you can rebuild your compressed assets with
+
+```
+$ bash Console/cake asset_compress build
+```
