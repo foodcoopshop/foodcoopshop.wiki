@@ -41,7 +41,7 @@ Once the database setup is complete, import [the clean database dump](../blob/ma
 * Example call to run the weekly sending of order lists:
 
 ```
-$ bash cake Console/SendOrderLists
+$ bash Console/cake SendOrderLists
 ```
 
 ## Unit Tests
