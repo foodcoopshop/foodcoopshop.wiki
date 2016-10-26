@@ -30,23 +30,23 @@ Once the database setup is complete, import [the clean database dump](../blob/ma
 * any credentials need to be put in [credentials.php](Config/credentials.default.php), rename the file to credentials.php
 * some configuration is already based in the database and can be changed here: /admin/configurations (superadmin privileges required)
 
-## Prepare the first user account: (superadmin privileges, active)
+## Preparing the first user account
 * Open the url www.yourhost.com/anmelden and register with your personal email address (down below at "Mitgliedskonto erstellen")
-* After the successful registration go to your database (e.g. PhpMyAdmin) and open the table "fcs_customers". There should be exactly one record (with your email address). Change the field "id_default_group" from 3 to 5
+* After the successful registration go to your database (e.g. phpMyAdmin) and open the table "fcs_customers". There should be one record (with your email address). Change the field "id_default_group" from 3 to 5
 * Additionally change the field "active" from 0 to 1, then open www.yourhost.com/neues-passwort-anfordern, type in your email address and press "Senden"
-* Now you are ready to login as a superadmin.
+* With the password that was sent to you by email you are able to login as a superadmin.
 
 ## Cronjobs
 * The cronjobs are located in [Console/Command](../blob/master/Console/Command)
-* Example call to run the weekly sending of order lists:
+* Example command to run the weekly sending of order lists:
 
 ```
 $ bash Console/cake SendOrderLists
 ```
 
 ## Unit Tests
-* To run the unit tests, create a second database on your computer and add a test database to your database.php. Please follow [Cake's testing documentation](http://book.cakephp.org/2.0/en/development/testing.html)
-* The tests can be run in the console or the web interface: www.yourdomain.com/test.php
+* To run the unit tests, create a second database and add a test database configuration to your database.php. Please read [Cake's testing documentation](http://book.cakephp.org/2.0/en/development/testing.html)
+* The tests can be run using the console or the web interface: www.yourdomain.com/test.php
 * When you run tests that require database access, **both default and test database (in your database.php) need to point to the test database!**
 
 ## Compress assets
