@@ -4,9 +4,15 @@ Mitglieder können ihre Daten selbst ändern, in dem sie - sofern sie eingeloggt
 Hier können Name, E-Mail-Adresse und Passwort geändert werden.
 
 ## Rechte-Verwaltung für Mitglieder
-Ihr als Foodcoop könnt selbst festlegen, ob neu registrierte Mitglieder die Gruppe "Admin" zugewiesen bekommen (d.h. sie dürfen im FoodCoopShop alles machen) oder die Gruppe "Mitglied" (nur eigene Bestellungen und Daten können eingesehen / geändert werden).
+Ihr als Foodcoop könnt selbst festlegen, ob neu registrierte Mitglieder die Gruppe "Mitglied" oder die Gruppe "Admin" zugewiesen bekommen.
 
-Die Gruppe kann unter dem Menüpunkt "Mitglieder" geändert werden.
+* Die Gruppe, die neuen Mitgliedern zugewiesen wird, ist unter "Einstellungen" änderbar.
+* Die zugewiesene Gruppe kann unter dem Menüpunkt "Mitglieder" geändert werden.
+
+## Gruppen
+* **Mitglied**: nur eigene Bestellungen und Daten können eingesehen / geändert werden
+* **Admin**: sie dürfen im FoodCoopShop fremde Bestellungen ändern, Hersteller, Seiten, Blog-Artikel, Kategorien und Varianten anlegen und bearbeiten
+* **Superadmin**: haben zusätzlich zu den Admin-Funktionen Zugriff auf die Finanzberichten und die Software-Einstellungen
 
 ## Mitglied löschen
 Falls ein Mitglied nicht mehr mitmachen möchte, gibt es zwei Möglichkeiten:
