@@ -2,7 +2,7 @@
 
 Menüpunkt "Hersteller" im FoodCoopShop, dann auf "x Artikel"-Button klicken und auf der Produkt-Seite oben rechts auf "Neuen Artikel anlegen" klicken.
 
-Danach kann der leere Artikel wie gewohnt bearbeitet werden (Steuersatz, Preis, Menge, Bezeichnung, Pfand usw.)
+Danach kann der neu angelegte Artikel wie gewohnt bearbeitet werden (Steuersatz, Preis, Menge, Bezeichnung, Pfand usw.)
 
 Wenn ein Artikel mehrere Ausprägungen hat (zb. Käse zu 100g und zu 200g, Apfelsaft in der 1L-Flasche und im 3L-Bag), kommen die Varianten zum Einsatz.
 
@@ -14,5 +14,5 @@ Im FoodCoopShop unter Hersteller - Artikel auf das Icon neben dem Pfand-Betrag k
 
 ## Steuersatz
 
-Bevor der Artikel online gestellt wird, bitte beim Hersteller genau nachfragen, welcher Steuersatz der richtige ist. Es gibt keine Möglichkeit (außer über die Datenbank, was aber sehr zeitaufwändig ist), den Steuersatz von bereits bestellten Artikeln zu ändern. Was dazu führt, dass der Hersteller eine falsche Rechnung bekommt. Der Steuersatz wird im FoodCoopShop (Menüpunkt "Artikel") angezeigt.
+Bevor der Artikel online gestellt wird, bitte sicherstellen, dass der Steuersatz der richtige ist. Den Steuersatz von bereits bestellten Artikeln zu ändern geht nur über "stornieren, neu bestellen, rückdatieren".
 
