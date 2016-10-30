@@ -1,3 +1,4 @@
+* [Software-Einstellungen](Software-Einstellungen]
 * [Guthaben-System](Guthaben-System)
 * [Artikelverwaltung](Artikel)
 * [Mitglieder-Verwaltung](Mitglieder)
