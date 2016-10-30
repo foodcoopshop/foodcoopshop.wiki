@@ -3,4 +3,4 @@
 Welcome to the FoodCoopShop wiki!
 
 * [Installation details](Installation-details)
-* [Documentation](Dokumentation-de) is only available in German.
+* [Documentation](Dokumentation-de) (so far only available in German).
