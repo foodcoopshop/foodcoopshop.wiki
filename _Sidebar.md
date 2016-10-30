@@ -1,5 +1,5 @@
 * FoodCoopShop Wiki
 
-** [Configuration](configuration)
+* * [Configuration](configuration)
 
-** [Dokumentation DE](documentation-de)
+* * [Dokumentation DE](documentation-de)
