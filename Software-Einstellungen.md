@@ -4,7 +4,6 @@ Alle aktiven Einstellungen sind unter der Url /admin/configurations ersichtlich 
 
 Die dateibasierten Einstellungen sind im Quellcode dokumentiert, die datenbankbasierten auf der Einstellungsseite selbst.
 
-> **Wie ändere ich das Logo für die Homepage bzw. die Default-Bilder für Hersteller, Produkte und Blog-Artikel.**
+> **Wie ändere ich das Logo für die Homepage bzw. die Default-Bilder für Hersteller, Produkte und Blog-Artikel?**
 
 Bei den Einstellungen (Link siehe oben) ist die Größe und der Pfad der Bilder ersichtlich. Einfach austauschen und per FTP hochladen.
-
