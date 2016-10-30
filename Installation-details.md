@@ -29,6 +29,7 @@ Once the database setup is complete, import [the clean database dump](../blob/ma
 * you can override the default configuration in [custom.config.default.php](../blob/master/Config/custom.config.default.php), rename this file to custom.config.php
 * any credentials need to be put in [credentials.php](Config/credentials.default.php), rename the file to credentials.php
 * some configuration is already based in the database and can be changed here: /admin/configurations (superadmin privileges required)
+* [Detailed configuration information in German](Software-Einstellungen)
 
 ## Preparing the first user account
 * Open the url www.yourhost.com/anmelden and register with your personal email address (down below at "Mitgliedskonto erstellen")
