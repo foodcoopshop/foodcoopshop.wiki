@@ -6,7 +6,7 @@ Die dateibasierten Einstellungen sind im Quellcode dokumentiert, die datenbankba
 
 > **Wie überschreibe ich Einstellungen in der app.config.php?**
 
-Damit bei Software-Updates die eigenen Einstellungen erhalten bleiben, bitte die Datei app.config.php nicht verändern. Stattdessen in der Daten custom.config.php die Einstellung überschreiben. Wenn eure Foodcoop z.B. die Bestelllisten am Dienstag versenden möchte (und nicht mittwochs, wie die Standardeinstellung es vorgibt), folgende Zeile in die custom.config.php ergänzen:
+Damit bei Software-Updates die eigenen Einstellungen erhalten bleiben, bitte die Datei app.config.php nicht verändern. Stattdessen in der Daten custom.config.php die gewünschte Einstellung überschreiben. Wenn eure Foodcoop z.B. die Bestelllisten am Dienstag versenden möchte (und nicht mittwochs, wie die Standardeinstellung es vorgibt), folgende Zeile in die custom.config.php ergänzen:
 
 ```
 Configure::write('app.sendOrderListsWeekday', 2);
