@@ -4,6 +4,18 @@ Alle aktiven Einstellungen sind unter der Url /admin/configurations ersichtlich 
 
 Die dateibasierten Einstellungen sind im Quellcode dokumentiert, die datenbankbasierten auf der Einstellungsseite selbst.
 
+> **Wie überschreibe ich Einstellungen in der app.config.php?**
+
+Damit bei Software-Updates die eigenen Einstellungen erhalten bleiben, bitte die Datei app.config.php nicht verändern. Stattdessen in der Daten custom.config.php die Einstellung überschreiben. Wenn eure Foodcoop z.B. die Bestelllisten am Dienstag versenden möchte (und nicht mittwochs, wie die Standardeinstellung es vorgibt), folgende Zeile in die custom.config.php ergänzen:
+
+```
+Configure::write('app.sendOrderListsWeekday', 2);
+```
+
+
 > **Wie ändere ich das Logo für die Homepage bzw. die Default-Bilder für Hersteller, Produkte und Blog-Artikel?**
 
 Bei den Einstellungen (Link siehe oben) ist die Größe und der Pfad der Bilder ersichtlich. Einfach austauschen und per FTP hochladen.
+
+> **Wie ändere ich das Logo für die Homepage bzw. die Default-Bilder für Hersteller, Produkte und Blog-Artikel?**
+
