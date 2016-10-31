@@ -6,3 +6,4 @@
 * [Guthaben-System](Guthaben-System)
 * [Abholung der Produkte](Abholung-der-Produkte)
 * [Sammelbestellungen](Sammelbestellungen)
+* [Rechtliches](Rechtliches)
