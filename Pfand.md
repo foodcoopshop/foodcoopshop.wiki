@@ -2,17 +2,22 @@
 
 Pfand wird in der Standard-Konfiguration (bargeldlose Zahlung) automatisch vom Guthaben des Mitglieds abgezogen, in der Guthaben-Übersicht aber extra ausgewiesen.
 
-Wenn ein Mitglied Leergebinde zurückbringt, kann unter "Bestellungen" unter dem Punkt "Pfand-Rückgabe" der Betrag des Leergebindes eingetragen werden. Dieser Betrag scheint dann in der Guthaben-Übersicht auf und erhöht das Guthaben des Mitglieds.
+Wenn ein **Mitglied Leergebinde zurückbringt,** kann unter "Bestellungen" unter dem Punkt "Pfand-Rückgabe" der Betrag des Leergebindes eingetragen werden. Dieser Betrag scheint dann in der Guthaben-Übersicht auf und erhöht das Guthaben des Mitglieds.
 
 ## Pfand-Abwicklung mit Hersteller
 
-Wenn ein Hersteller Leergebinde mitnimmt, kann er entweder selbst unter dem Menüpunkt "Pfandkonto" den Wert des Leergebindes eintragen. Es wird dann mit dem gelieferten Pfand gegengerechnet.
+Wenn ein **Hersteller Leergebinde zurücknimmt**, kann er selbst unter dem Menüpunkt **Pfandkonto** den Wert des Leergebindes eintragen. Es wird dann mit dem gelieferten Pfand gegengerechnet und schön übersichtlich dargestellt.
 
-Auch Admins können diese Leergebinde-Rücknahmen für den Hersteller eintragen. Der Link zum Pfandkonto befindet sich auf der Hersteller-Liste.
+Auch Admins können diese Leergebinde-Rücknahmen für den Hersteller eintragen. Der Link zum Pfandkonto des jeweiligen Herstellers befindet sich auf der Hersteller-Liste in der Spalte **Pfand**.
 
-Sowohl der Menüpunkt "Pfandkonto" im Hersteller-Login als auch der Link zum Pfandkonto des Herstellers in der Hersteller-Liste scheinen nur auf, wenn zumindest ein Produkt mit Pfand beim Hersteller bestellt wurde. Viele Hersteller verwenden keinen Pfand und werden so durch den nicht benötigten Menüpunkt nicht unnötig verwirrt.
+Sowohl der Menüpunkt **Pfandkonto** im Hersteller-Login als auch der Link zum Pfandkonto des Herstellers in der Hersteller-Liste **scheinen nur auf, wenn zumindest ein Produkt mit Pfand beim Hersteller bestellt wurde**. Viele Hersteller verwenden keinen Pfand und werden so durch den nicht benötigten Menüpunkt nicht unnötig verwirrt.
 
-Am Ende des Jahres sollte das Pfandkonto mit einer Ausgleichszahlung ausgeglichen werden. Das kann nur von Superadmins erledigt werden.
+## Jahresabschluss
 
-Im Finanzbericht "Pfand" scheinen nur diese Ausgleichs-Zahlungen auf, nicht die Leergebinde-Rücknahmen.
-Die Summe des Pfandes in der Mitglieder-Liste enthält neben den Pfand-Lieferungen und den Pfand-Rückgaben für Mitglieder ebenfalls nur die Ausgleichs-Zahlungen. Diese Summe sollte am Ende des Jahres 0 sein.
+Da selten das gesamte Pfand in Form von Leergebinde zurückgegen wird, muss am Ende des Jahres das Pfandkonto mit einer Ausgleichszahlung ausgeglichen werden. Das kann von **Superadmins** in den jeweiligen Pfandkonten der Hersteller erledigt werden.
+
+## Finanzbericht "Pfand" und Pfand-Saldo in Mitglieder-Übersicht
+
+Im **Finanzbericht Pfand** scheinen nur diese Ausgleichs-Zahlungen auf, nicht die Leergebinde-Rücknahmen.
+
+Der Saldo des Pfandes in der Mitglieder-Liste enthält neben den Pfand-Lieferungen und den Pfand-Rückgaben für Mitglieder ebenfalls nur die Ausgleichs-Zahlungen. Diese Summe sollte am Ende des Jahres 0 sein.
