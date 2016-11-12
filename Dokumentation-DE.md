@@ -1,5 +1,5 @@
 * [Software-Einstellungen](Software-Einstellungen)
-* [Artikelverwaltung](Artikel)
+* [Artikel-Verwaltung](Artikel)
 * [Mitglieder-Verwaltung](Mitglieder)
 * [Hersteller-Verwaltung](Hersteller)
 * [Pfand-Verwaltung](Pfand)
