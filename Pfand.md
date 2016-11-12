@@ -1,5 +1,18 @@
+## Pfand-Abwicklung mit Mitglied
+
+Pfand wird in der Standard-Konfiguration (bargeldlose Zahlung) automatisch vom Guthaben des Mitglieds abgezogen, in der Guthaben-Übersicht aber extra ausgewiesen.
+
+Wenn ein Mitglied Leergebinde zurückbringt, kann unter "Bestellungen" unter dem Punkt "Pfand-Rückgabe" der Betrag des Leergebindes eingetragen werden. Dieser Betrag scheint dann in der Guthaben-Übersicht auf und erhöht das Guthaben des Mitglieds.
+
 ## Pfand-Abwicklung mit Hersteller
 
-Jedes Mal, wenn ein Hersteller Leergebinde mitnimmt (also an ihn zurück geht), muss der Wert des Leergebindes notiert werden. Das geht noch nicht im FoodCoopShop, ihr könnt dafür z.B. eine Excel-Liste verwenden. Die Pfand-Eingänge sind ja auch im Nachhinein über "Bestellte Artikel - gefiltert nach Hersteller" herauszufinden, müssen also nicht gesondert notiert werden.Da das von den Mitgliedern eingezahlte Guthaben ja auch Pfand beinhaltet, findet Ihr in der Mitglieder-Liste in der Summe oben zwei Werte: der erste ist der Gesamt-Saldo der Guthaben (für Produkte), dieser sollte immer positiv sein.Der zweite Wert darunter ist der Gesamt-Saldo des Pfandes, dieser sollte immer negativ sein. Negativ bedeutet, dass zuviel Pfand einbehalten wurde und den Mitgliedern noch nicht über den Button "Pfand retour" wieder gutgeschrieben wurde.
+Wenn ein Hersteller Leergebinde mitnimmt, kann er entweder selbst unter dem Menüpunkt "Pfandkonto" den Wert des Leergebindes eintragen. Es wird dann mit dem gelieferten Pfand gegengerechnet.
 
-Wenn ihr nun den Betrag ermittelt hat, den ihr an den Hersteller überwiesen müsst, wird da Geld von dem Konto, auf das die Guthaben überwiesen werden, genommen. Um den Gesamt-Saldo des Pfandes anzupassen, empfehle ich, einen User für die Foodcoop anzulegen, eine Bestellung mit einem Artikel zu tätigen und dann den Artikel zu stornieren (damit ihr eine Bestellung seht und Pfand-Retour eintragen könnt. Dann auf den Link "Kommentar hinzufügen" klicken und reinschreiben, für welchen Hersteller und welchen Zeitraum das Pfand retour ging. Im Guthaben-System des Users scheint der Text dann auf und somit ist nachvollziehbar, wer wann wieviel an Pfand-Geld bekommen hat.
+Auch Admins können diese Leergebinde-Rücknahmen für den Hersteller eintragen. Der Link zum Pfandkonto befindet sich auf der Hersteller-Liste.
+
+Sowohl der Menüpunkt "Pfandkonto" im Hersteller-Login als auch der Link zum Pfandkonto des Herstellers in der Hersteller-Liste scheinen nur auf, wenn zumindest ein Produkt mit Pfand beim Hersteller bestellt wurde. Viele Hersteller verwenden keinen Pfand und werden so durch den nicht benötigten Menüpunkt nicht unnötig verwirrt.
+
+Am Ende des Jahres sollte das Pfandkonto mit einer Ausgleichszahlung ausgeglichen werden. Das kann nur von Superadmins erledigt werden.
+
+Im Finanzbericht "Pfand" scheinen nur diese Ausgleichs-Zahlungen auf, nicht die Leergebinde-Rücknahmen.
+Die Summe des Pfandes in der Mitglieder-Liste enthält neben den Pfand-Lieferungen und den Pfand-Rückgaben für Mitglieder ebenfalls nur die Ausgleichs-Zahlungen. Diese Summe sollte am Ende des Jahres 0 sein.
