@@ -1,13 +1,17 @@
-## Persönliche Daten und Passwort ändern
-Mitglieder können ihre Daten selbst ändern, in dem sie - sofern sie eingeloggt sind - oben rechts auf ihren Namen klicken und dann auf den Punkt "Ihre persönlichen Daten".
+## Mitglied anlegen / registrieren
 
-Hier können Name, E-Mail-Adresse und Passwort geändert werden.
+Jedes Mitglied kann sich selbst registrieren. Dazu auf den Punkt "Anmelden" klicken und unter "Mitgliedskonto erstellen" die E-Mail-Adresse eintragen und den Anweisungen folgen.
+
+Je nach Einstellung (kann von Superadmins geändert werden) muss das Mitglied erst von einem Admin aktiviert werden (Standard-Einstellung) oder ist sofort freigeschalten.
+
+## Daten ändern
+Mitglieder können unter "Meine Daten" ihre Daten selbst ändern, in dem sie - sofern sie eingeloggt sind - oben rechts auf ihren Namen klicken.
+
+## Passwort ändern
+Unterhalb des Menüpunktes "Meine Daten" befindet sich der Menüpunkt "Passwort ändern"
 
 ## Rechte-Verwaltung für Mitglieder
-Ihr als Foodcoop könnt selbst festlegen, ob neu registrierte Mitglieder die Gruppe "Mitglied" oder die Gruppe "Admin" zugewiesen bekommen.
-
-* Die Gruppe, die neuen Mitgliedern zugewiesen wird, ist unter "Einstellungen" änderbar.
-* Die zugewiesene Gruppe kann unter dem Menüpunkt "Mitglieder" geändert werden.
+Ihr als Foodcoop könnt in den Einstellungen selbst festlegen, ob neu registrierte Mitglieder die Gruppe "Mitglied" (Standard-Einstellung) oder die Gruppe "Admin" zugewiesen bekommen. Die zugewiesene Gruppe kann unter dem Menüpunkt "Mitglieder" geändert werden (Bearbeiten-Symbol neben der Gruppe). Damit die Änderungen aktiv werden, muss sich das Mitglied aus- und wieder einloggen.
 
 ## Gruppen
 * **Mitglied**: nur eigene Bestellungen und Daten können eingesehen / geändert werden
