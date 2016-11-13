@@ -16,3 +16,4 @@ Im FoodCoopShop unter Hersteller - Artikel auf das Icon neben dem Pfand-Betrag k
 
 Bevor der Artikel online gestellt wird, bitte sicherstellen, dass der Steuersatz der richtige ist. Den Steuersatz von bereits bestellten Artikeln zu ändern geht nur über "stornieren, neu bestellen, rückdatieren".
 
+Tipp: In den Hersteller-Optionen kann jedem **Hersteller ein Standard-Steuersatz zugewiesen werden**. Dies ist der Steuersatz, der neu angelegten Artikel automatisch zugewiesen wird.
