@@ -11,11 +11,10 @@ Ihr als Foodcoop könnt selbst festlegen, ob neu registrierte Mitglieder die Gru
 
 ## Gruppen
 * **Mitglied**: nur eigene Bestellungen und Daten können eingesehen / geändert werden
-* **Admin**: sie dürfen im FoodCoopShop fremde Bestellungen ändern, Hersteller, Seiten, Blog-Artikel, Kategorien und Varianten anlegen und bearbeiten
-* **Superadmin**: haben zusätzlich zu den Admin-Funktionen Zugriff auf die Finanzberichten und die Software-Einstellungen
+* **Admin**: sie dürfen im FoodCoopShop fremde Bestellungen ändern, Hersteller, Seiten, Blog-Artikel, Slideshow-Bilder, Kategorien und Varianten anlegen und bearbeiten
+* **Superadmin**: haben zusätzlich zu den Admin-Funktionen Zugriff auf die Finanzberichte, die Software-Einstellungen und können Pfand-Ausgleichszahlungen für Hersteller eintragen.
 
 ## Mitglied löschen
 Falls ein Mitglied nicht mehr mitmachen möchte, gibt es zwei Möglichkeiten:
 Das Mitglied hat bereits Bestellungen gemacht: Mitglied deaktivieren (sonst können die Bestellungen im Nachhinein nicht mehr richtig zugeordnet werden)
 Das Mitglied hat noch keine Bestellungen gemacht: Mitglied löschen (noch nicht implementiert)
-
