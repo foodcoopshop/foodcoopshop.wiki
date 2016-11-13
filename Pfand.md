@@ -24,4 +24,4 @@ Im **Finanzbericht Pfand** scheinen nur diese Ausgleichs-Zahlungen auf, nicht di
 
 ## Pfand-Saldo in Mitglieder-Übersicht
 
-Der Saldo des Pfandes in der Mitglieder-Liste enthält neben den Pfand-Lieferungen und den Pfand-Rückgaben für Mitglieder ebenfalls nur die Ausgleichs-Zahlungen. Diese Summe sollte am Ende des Jahres 0 sein.
+Der Saldo des Pfandes in der Mitglieder-Liste enthält neben den Pfand-Lieferungen und den Pfand-Rückgaben für Mitglieder ebenfalls nur die Ausgleichs-Zahlungen. Diese Zahl ist der Betrag, der auf dem Guthaben-Konto liegt, aber für Pfand-Ausgleichszahlungen vorgesehen ist.
