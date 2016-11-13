@@ -1,10 +1,10 @@
-Seit Ende 2016 gibt es als neue Funktion das **Pfandkonto für die Hersteller**.
+Seit Ende 2016 gibt es die neue Funktion **"Pfandkonto für die Hersteller"**.
 
 ## Pfand-Abwicklung mit Mitglied
 
-Pfand wird in der Standard-Konfiguration (bargeldlose Zahlung) automatisch vom Guthaben des Mitglieds abgezogen, in der Guthaben-Übersicht aber extra ausgewiesen.
+Pfand wird in der Standard-Konfiguration (bargeldlose Zahlung) automatisch vom Guthaben des Mitglieds abgezogen In der Guthaben-Übersicht wird es in einer extra Spalte ausgewiesen.
 
-Wenn ein **Mitglied Leergebinde zurückbringt,** kann unter "Bestellungen" unter dem Punkt "Pfand-Rückgabe" der Betrag des Leergebindes eingetragen werden. Dieser Betrag scheint dann in der Guthaben-Übersicht auf und erhöht das Guthaben des Mitglieds.
+Wenn ein **Mitglied Leergebinde zurückbringt,** kann bei "Bestellungen" unter dem Punkt "Pfand-Rückgabe" der Betrag des Leergebindes eingetragen werden. Dieser Betrag scheint dann in der Guthaben-Übersicht auf und erhöht das Guthaben des Mitglieds.
 
 ## Pfand-Abwicklung mit Hersteller
 
