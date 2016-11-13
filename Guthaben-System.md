@@ -4,8 +4,10 @@
 
 ![](https://www.foodcoopshop.com/wp-content/uploads/2016/09/guthaben-system-2.png)
 
-Alle Bestellungen scheinen dann bei jedem Mitglied im Menüpunkt "Guthaben" auf, ebenso die eingezahlten Guthaben und Pfand. Ganz oben in der Liste steht der aktuelle Kontostand. Jeden Freitag wird automatisch eine Erinnerungs-Mail an jene Mitglieder versendet, deren Kontostand negativ ist. Mitglieder, die einen positiven Kontostand haben, werden nicht benachrichtigt.
+Alle Bestellungen scheinen dann bei jedem Mitglied im Menüpunkt "Guthaben" auf, ebenso die eingezahlten Guthaben-Aufladungen und das Pfand. Ganz oben in der Liste steht der aktuelle Kontostand. Jeden Freitag wird automatisch eine Erinnerungs-Mail an jene Mitglieder versendet, deren Kontostand negativ ist. Mitglieder, die einen positiven Kontostand haben, werden nicht benachrichtigt.
 
-Es kann ein Bestelllimit angegeben werden, ab dem nicht mehr bestellt werden kann (z.B. - € 100,00).
+In den Einstellungen kann ein Bestell-Limit angegeben werden, ab dem nicht mehr bestellt werden kann (z.B. - € 100,00).
 
-Welche Mitglieder im Minus sind, sehen alle Admins unter "Aktivitäten", Filter setzen auf "Cronjob: Guthaben überprüfen". Superadmins finden unter "Finanzberichte" eine Möglichkeit, Buchungen auf dem Bankkonto mit den eingezahlten Beträgen zu vergleichen. So können eventuelle Fehlbuchungen korrigiert werden.
+Welche Mitglieder im Minus sind, sehen alle Admins unter "Aktivitäten", Filter setzen auf "Cronjob: Guthaben überprüfen".
+
+Superadmins finden zudem unter "Finanzberichte" eine Möglichkeit, Buchungen auf dem Bankkonto mit den eingezahlten Beträgen zu vergleichen. So können eventuelle Fehlbuchungen korrigiert werden. Das korrigieren muss das jeweilige Mitglied selbst vornehmen, da Admins bzw. Superadmins auf das Guthaben-System der Mitglieder (noch) keinen Zugriff haben.
