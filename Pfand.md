@@ -1,3 +1,5 @@
+Seit Ende 2016 gibt es als neue Funktion das **Pfandkonto für die Hersteller**.
+
 ## Pfand-Abwicklung mit Mitglied
 
 Pfand wird in der Standard-Konfiguration (bargeldlose Zahlung) automatisch vom Guthaben des Mitglieds abgezogen, in der Guthaben-Übersicht aber extra ausgewiesen.
