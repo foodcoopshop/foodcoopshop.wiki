@@ -4,4 +4,4 @@
 
 * [Installation details](Installation-details)
 * [Documentation](Dokumentation-de) (so far only available in German).
-* [Features - foodcoopshop.com](https://www.foodcoopshop.com/die-features) (German)
+* [Features - foodcoopshop.com](https://www.foodcoopshop.com/die-features "title" target="_blank") (German)
