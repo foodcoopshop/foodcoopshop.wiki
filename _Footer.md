@@ -1,1 +1,1 @@
-Weitere Informationen zum FoodCoopShop findest du unter [www.foodcoopshop.com](https://www.foodcoopshop.com)
+Weitere Informationen zum FoodCoopShop findest du unter [https://www.foodcoopshop.com](https://www.foodcoopshop.com)
