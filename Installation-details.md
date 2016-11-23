@@ -4,8 +4,8 @@ The project's [README.md](../blob/master/README.md) explains the installation.
 If you have questions please drop me an email: office@foodcoopshop.com (Mario)
 
 ## Document Root / Virtual Host
-* Your virutal host should end with ".dev", to automatically recognize dev environment and set the correct debug mode.
-* The host's document root must point to /webroot
+* If you develop on your local machine, your virutal host should end with ".dev". Then, dev environment and correct debug mode are set automtically.
+* The host's document root needs to point to /webroot
 
 ## Database configuration
 * Rename [database.default.php](../blob/master/Config/database.default.php) to database.php and change the configuration to your database settings
