@@ -12,7 +12,7 @@ Welche Mitglieder im Minus sind, sehen alle Admins unter "Aktivitäten", Filter 
 ## Controlling und Rückzahlungen
 Superadmins finden zudem unter "Finanzberichte" eine Möglichkeit, Buchungen auf dem Bankkonto mit den eingezahlten Beträgen zu vergleichen. So können eventuelle Fehlbuchungen korrigiert werden. Das korrigieren muss das jeweilige Mitglied selbst vornehmen, da Admins bzw. Superadmins auf das Guthaben-System der Mitglieder (noch) keinen Zugriff haben.
 
-**UPDATE v1.1**
+**Update Version 1.1**
 
 Es kann ein Maximalwert für die einzelnen Guthaben-Aufladungen angegeben werden. Die Standardeinstellung ist € 500,00.
 
