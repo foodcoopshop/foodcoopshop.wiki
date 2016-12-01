@@ -16,7 +16,7 @@ Ihr als Foodcoop könnt in den Einstellungen selbst festlegen, ob neu registrier
 ## Gruppen
 * **Mitglied**: nur eigene Bestellungen und Daten können eingesehen / geändert werden
 * **Admin**: sie dürfen im FoodCoopShop fremde Bestellungen ändern, Hersteller, Seiten, Blog-Artikel, Slideshow-Bilder, Kategorien und Varianten anlegen und bearbeiten
-* **Superadmin**: haben zusätzlich zu den Admin-Funktionen Zugriff auf die Finanzberichte, die Software-Einstellungen und können Pfand-Ausgleichszahlungen für Hersteller eintragen.
+* **Superadmin**: haben zusätzlich zu den Admin-Funktionen Zugriff auf die Finanzberichte, die Software-Einstellungen und können Pfand-Ausgleichszahlungen für Hersteller eintragen. Sie können auf das Guthaben-System anderer Mitglieder zugreifen und dort zusätzlich zu den "normalen" Funktionen auch Rückzahlungen tätigen.
 
 ## Mitglied löschen
 Falls ein Mitglied nicht mehr mitmachen möchte, gibt es zwei Möglichkeiten:
