@@ -16,4 +16,4 @@ Superadmins finden zudem unter "Finanzberichte" eine Möglichkeit, Buchungen auf
 
 Es kann ein Maximalwert für die einzelnen Guthaben-Aufladungen angegeben werden. Die Standardeinstellung ist € 500,00.
 
-**Superadmins **können auch Guthaben-Aufladungen und Rückzahlungen (z.B. wenn das Mitglied aus dem Verein ausscheidet und noch über Guthaben verfügt) für andere Mitglieder tätigen, sowie bereits getätigte Einzahlungen aus fremden Guthaben-Konten löschen. Dazu in der Mitglieder-Liste auf den jeweiligen Kontostand des Mitglieds klicken.
+**Superadmins** können auch Guthaben-Aufladungen und Rückzahlungen (z.B. wenn das Mitglied aus dem Verein ausscheidet und noch über Guthaben verfügt) für andere Mitglieder tätigen, sowie bereits getätigte Einzahlungen aus fremden Guthaben-Konten löschen. Dazu in der Mitglieder-Liste auf den jeweiligen Kontostand des Mitglieds klicken.
