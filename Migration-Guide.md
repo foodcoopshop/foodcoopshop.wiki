@@ -1,5 +1,6 @@
 ### FCS v1.1 to FCS v1.2
 * the file-based configuration "app.name" and "app.addressForPdf" have moved to database-based configuration and need to be set manually (/admin/configurations)
+* apply all task of the migration "FCS v1.0 to FCS v1.1" down below
 
 ### FCS v1.0 to FCS v1.1
 * replace source code except folders /files_private and /webroot/files
