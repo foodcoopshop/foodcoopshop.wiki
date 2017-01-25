@@ -21,4 +21,4 @@ Ihr als Foodcoop könnt in den Einstellungen selbst festlegen, ob neu registrier
 ## Mitglied löschen
 Falls ein Mitglied nicht mehr mitmachen möchte, gibt es zwei Möglichkeiten:
 Das Mitglied hat bereits Bestellungen gemacht: Mitglied deaktivieren (sonst können die Bestellungen im Nachhinein nicht mehr richtig zugeordnet werden)
-Das Mitglied hat noch keine Bestellungen gemacht: Mitglied löschen (noch nicht implementiert)
+Das Mitglied hat noch keine Bestellungen gemacht: Mitglied löschen (noch nicht möglich)
