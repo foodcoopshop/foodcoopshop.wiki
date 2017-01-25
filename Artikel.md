@@ -12,7 +12,7 @@ Um eine Variante zu einem Artikel zu erstellen, einfach auf das +-Zeichen neben 
 
 ## Bild hochladen
 
-Auf das Bild-Symbol klicken und entweder ein neues Bild hochladen, oder das bestehende Bild ersetzen. Neue Bilder können direkt nach dem Hochladen gedreht werden, nach dem Speichern steht diese praktische Funktion nicht mehr zur Verfügung.
+Auf das Bild-Symbol klicken und entweder ein neues Bild hochladen, oder das bestehende Bild ersetzen. Neue Bilder können direkt nach dem Hochladen gedreht werden, nach dem Speichern steht diese praktische Funktion nicht mehr zur Verfügung. Bilder zu Varianten sind nicht möglich, es wird immer das Bild des Haupt-Produktes angezeigt.
 
 ## Beschreibung / Einheit
 
@@ -48,4 +48,4 @@ Im FoodCoopShop unter Hersteller - Artikel auf das Icon neben dem Pfand-Betrag k
 
 ## Status (aktiv / inaktiv)
 
-Soll das Produkt im Shop sichtbar sein, oder nicht?
+Soll das Produkt auf der Bestell-Seite sichtbar sein, oder nicht?
