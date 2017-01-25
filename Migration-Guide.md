@@ -1,7 +1,7 @@
 ### FCS v1.1 to FCS v1.2
 * replace source code => see bottom of page
 * the file-based configuration "app.name" and "app.addressForPdf" have moved to database-based configuration and need to be set manually (/admin/configurations)
-* execute the database migration script /Config/sql/migrations/v1.2.0.sql
+* execute the database migration script [v1.2.0.sql](../blob/master/Config/sql/migrations/v1.2.0.sql)
 
 ### FCS v1.0 to FCS v1.1
 * replace source code => see bottom of page
