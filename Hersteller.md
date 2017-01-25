@@ -1,8 +1,8 @@
 ## Hersteller anlegen
 
-Admins und Superadmins haben die Möglichkeit, Hersteller anzulegen : **Hersteller** - Neuen Hersteller erstellen
+Admins und Superadmins haben die Möglichkeit, Hersteller anzulegen: **Hersteller** - Neuen Hersteller erstellen
 
-Damit sich der Hersteller einloggen kann, unter "Anmelden" und "Passwort vergessen" für den Hersteller ein neues Passwort anfordern. Der Hersteller bekommt das Passwort dann an seine Adresse zugeschickt.
+Damit sich der Hersteller einloggen kann, unter "Anmelden" und dann "Passwort vergessen" für den Hersteller ein neues Passwort anfordern. Der Hersteller bekommt das Passwort dann an seine Adresse zugeschickt.
 
 ## Hersteller-Einstellungen
 
