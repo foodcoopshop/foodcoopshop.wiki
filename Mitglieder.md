@@ -19,6 +19,4 @@ Ihr als Foodcoop könnt in den Einstellungen selbst festlegen, ob neu registrier
 * **Superadmin**: haben zusätzlich zu den Admin-Funktionen Zugriff auf die Finanzberichte, die Software-Einstellungen und können Pfand-Ausgleichszahlungen für Hersteller eintragen. Sie können auf das Guthaben-System anderer Mitglieder zugreifen und dort zusätzlich zu den "normalen" Funktionen auch Rückzahlungen tätigen.
 
 ## Mitglied löschen
-Falls ein Mitglied nicht mehr mitmachen möchte, gibt es zwei Möglichkeiten:
-Das Mitglied hat bereits Bestellungen gemacht: Mitglied deaktivieren (sonst können die Bestellungen im Nachhinein nicht mehr richtig zugeordnet werden)
-Das Mitglied hat noch keine Bestellungen gemacht: Mitglied löschen (noch nicht möglich)
+Falls ein Mitglied nicht mehr mitmachen möchte, kann man es momentan nur deaktivieren, aber nicht löschen. Das Mitglied kann sich dann nicht mehr einloggen.
