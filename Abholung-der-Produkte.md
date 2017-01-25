@@ -18,6 +18,8 @@ Wenn ein Hersteller die Bestellliste, die er per E-Mail bekommen hat, vergessen 
 
 Falls ein Artikel nicht geliefert wird, musst du ihn stornieren, damit das Mitglied ihn nicht bezahlen muss und der Artikel nicht auf der Rechnung für den Hersteller auftaucht. Unter "Bestellungen / Bestellte Artikel" findest du ganz rechts in der Zeile das Symbol für das Stornieren, du musst einen Grund für die Stornierung angeben. Hersteller und Mitglied werden automatisch per E-Mail über die Stornierung informiert. Falls man mal nachschauen muss, welche Artikel storniert worden sind, einfach auf den Menüpunkt "Bestellungen / Stornierte Artikel" klicken.
 
+Falls mal mehrere Artikel gleichzeitig storniert werden müssen, kann man links die Häkchen setzen und unten auf "Ausgewählte Artikel stornieren" klicken.
+
 ## Korrigieren des Preises eines bestellten Artikels (Nullpreis-Produkt)
 
 Manchmal kommt es vor, dass der Preis des bereits bestellten Artikels geändert werden muss (Nullpreis-Produkt). Dafür auf das Bearbeiten-Symbol neben dem Preis klicken.
