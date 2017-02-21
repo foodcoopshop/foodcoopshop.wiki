@@ -40,12 +40,15 @@ Once the database setup is complete, import [the clean database dump](../blob/ma
 * With the password that was sent to you by email you are able to login as a superadmin.
 
 ## Cronjobs
+* Your provider should support command-line cronjobs.
 * The cronjobs are located in [Console/Command](../blob/master/Console/Command)
-* Example command to run the weekly sending of order lists:
+* Example command to run the weekly sending of order lists (e.g. Tuesday 4 am)
 
 ```
 $ bash Console/cake SendOrderLists
 ```
+
+* There are weekly and monthly cronjobs, the cronjob "SendInvoices" must be called once a month (day 11). Be sure that your provider supports that!
 
 ## Unit Tests
 * To run the unit tests, create a second database and add a test database configuration to your database.php. Please read [Cake's testing documentation](http://book.cakephp.org/2.0/en/development/testing.html)
