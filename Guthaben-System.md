@@ -16,3 +16,6 @@ Superadmins finden zudem unter "Finanzberichte" eine Möglichkeit, Buchungen auf
 Es kann ein Maximalwert für die einzelnen Guthaben-Aufladungen angegeben werden. Die Standardeinstellung ist € 500,00.
 
 **Superadmins** können auch Guthaben-Aufladungen und Rückzahlungen (z.B. wenn das Mitglied aus dem Verein ausscheidet und noch über Guthaben verfügt) für andere Mitglieder tätigen, sowie bereits getätigte Einzahlungen aus fremden Guthaben-Konten löschen. Dazu in der Mitglieder-Liste auf den jeweiligen Kontostand des Mitglieds klicken.
+
+##Update FCS v1.2
+Superadmins können unter "Finanzberichte" die Guthaben-Aufladungen bestätigen oder zurückweisen, der Status scheint dann im Guthaben-System der Mitglieder auf. So können fehlerhafte Aufladungen frühzeitig erkannt werden.
