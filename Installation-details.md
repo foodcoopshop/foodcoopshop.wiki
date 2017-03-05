@@ -4,77 +4,108 @@ This is the installation for using the software "as is". If You want to contribu
 If you have questions please drop me an email: office@foodcoopshop.com (Mario)
 
 ### Requirements
-* Webserver with root access and cronjobs
-* Apache with mod_rewrite
+* Server connected to internet with root access / sudo and cronjobs
+* Apache with `mod_rewrite`
 * PHP 5.5 or higher (PHP 7 recommended)
 * MySQL 5.4 or higher
 * A domain name registered for You
-* Basic understanding of webserver configuration and server administration
+* Basic understanding of Apache Webserver, MySQL Database and Linux Server administration
+
+That's too much in depths for You? Look at [this offer](https://www.foodcoopshop.com/das-angebot/) (German only) or drop me an email: office@foodcoopshop.com (Mario).
 
 ### Demo installation
-There is a [demo installation](https://www.foodcoopshop.com/demo/) already running for You (German only).
+There is a [demo installation](https://www.foodcoopshop.com/demo/) already running for You (German only). Feel free to test before installation!
 
 ### Download latest version to Your server
-The latest stable version is available at https://www.foodcoopshop.com/download. Do not clone from Git.
+The latest stable version is available at https://www.foodcoopshop.com/download. **Do not clone from Git!**
 
-Download and unpack the ZIP file. Upload the content of the versioned folder to Your server (e.g. using FTP). The destination folder must be accessible to Your Apache Server, but not the Document Root (e.g. /var/www/foodshopcoop).
+Download and unpack the ZIP file. Upload the content of the versioned folder to Your server (e.g. using FTP). The destination folder must be accessible to Your Apache Server, but not the Document Root (e.g. /var/www/foodcoopshop).
+Set the file access rights so that the Apache user (e.g. www-data) owns all files and folders:
+```
+me@home:/var/www$ sudo chown -R www-data:www-data foodcoopshop
+```
 
 ### Document Root / Virtual Host
-* If you develop on your local machine, your virutal host should end with ".dev". Then, dev environment and correct debug mode are set automtically.
-* The host's document root needs to point to /webroot
+Create a new virtual host in Your Apache configuration. Most common is copying /etc/apache2/sites-available/000-default.conf to 020-foodcoopshop.conf and symlinking it to /etc/apache2/sites-enabled:
 
-## Database configuration
-* Rename [database.default.php](../blob/master/Config/database.default.php) to database.php and change the configuration to your database settings
-* Use [Cake's database documentation](http://book.cakephp.org/2.0/en/development/configuration.html) for more information
+```
+me@home:/etc/apache2/sites-available$ sudo cp 000-default.conf 020-foodcoopshop.conf
+me@home:/etc/apache2/sites-available$ sudo ln 020-foodcoopshop.conf ../sites-enabled
+```
 
-## Importing the database dump
-Once the database setup is complete, import [the clean database dump](../blob/master/Config/sql/_installation/clean-db-dump.sql)
+Now use Your favourite editor to edit the new config file 020-foodcoopshop.conf (You must have root rights to edit):
+* Set `ServerAdmin` to a local mail account (e.g. root@localhost)
+* Set `DocumentRoot` to /path/to/webroot (e.g. /var/www/foodcoopshop/webroot)
+* Add a <Directory> section to allow public access and make .htaccess work:
+```
+    <Directory /var/www/foodcoopshop/webroot>
+        Options FollowSymLinks MultiViews
+        AllowOverride All
+        Order allow,deny
+        allow from all
+    </Directory>
+```
 
-## Email configuration
-* Rename [email.default.php](../blob/master/Config/email.default.php) to email.php and change the configuration to your email settings
-* Use [Cake's email documentation](http://book.cakephp.org/2.0/en/core-utility-libraries/email.html) for more information
-* Once you created a user with superadmin privileges, you can test your email configuration by accessing /admin/configurations/sendTestEmail
+Then restart the webserver:
+```
+me@home:/etc/apache2/sites-available$ sudo service apache2 restart
+```
+
+## Database Setup
+* Create a new database (e.g. foodcoopshop_db) and a new user (e.g. fcs_db_user) using the `mysql` commandline tool. Refer to `man mysql` and [the online manual](https://dev.mysql.com/doc/refman/5.7/en/). Grant all rights on the new database to the new user. Note: In SQL terms the database is called _scheme_, so actually You create a new _scheme_ and grant _scheme_ rights.
+* Copy [database.default.php](../blob/master/Config/database.default.php) to database.php and change the configuration to your database settings
+* Use [Cake's database documentation](http://book.cakephp.org/2.0/en/development/configuration.html) for more information about the available options
+* Import the initial database data from [the clean database dump](../blob/master/Config/sql/_installation/clean-db-dump.sql). You can use the commandline or a webbased tool like [Adminer](https://www.adminer.org/) or phpMyAdmin.
 
 ## Credentials
-* Rename [credentials.default.php](../blob/master/Config/credentials.default.php) to credentials.php and change the configuration
+* Copy [credentials.default.php](../blob/master/Config/credentials.default.php) to credentials.php and change the configuration
+* The valid Super Admin account will be created later
+* The eMail error logging can be enabled to ease server monitoring
 
-## Changing security keys
-* Open your domain (e.g. www.yourfoodcoop.com) in a browser and follow the steps to change your security keys:  app.cookieKey, Security.salt and Security.cipherSeed need to be changed in your custom.config.php
+## Email configuration
+* Copy [email.default.php](../blob/master/Config/email.default.php) to email.php and change the configuration to your email settings
+* Use [Cake's email documentation](http://book.cakephp.org/2.0/en/core-utility-libraries/email.html) for more information
+* Once you created a Super Admin account (will be created later), You can test your email configuration by accessing http://yourdomain.tld/admin/configurations/sendTestEmail in Your browser.
 
 ## Configuring FoodCoopShop
-
-* the default configuration is found in [app.config.php](../blob/master/Config/app.config.php).
-* you can override the default configuration in [custom.config.default.php](../blob/master/Config/custom.config.default.php), rename this file to custom.config.php
-* any credentials need to be put in [credentials.php](Config/credentials.default.php), rename the file to credentials.php
-* some configuration is already based in the database and can be changed here: /admin/configurations (superadmin privileges required)
+* Copy [custom.config.default.php](../blob/master/Config/custom.config.default.php) to custom.config.php and change the configuration
+* Set `app.cakeServerName` to Your servers data http://yourdomain.tld (e.g. http://www.yourfoodcoop.com)
+* Set the security keys as shown below
+* The default configuration is found in [app.config.php](../blob/master/Config/app.config.php).
+* Some configuration is stored in the database and must be changed from the admin screen: http://yourdomain.tld/admin/configurations (Super Admin account required)
 * [Detailed configuration information in German](Software-Einstellungen)
 
-## Preparing the first user account
-* Open the url www.yourhost.com/anmelden and register with your personal email address (down below at "Mitgliedskonto erstellen")
-* After the successful registration go to your database (e.g. phpMyAdmin) and open the table "fcs_customers". There should be one record (with your email address). Change the field "id_default_group" from 3 to 5
-* Additionally change the field "active" from 0 to 1, then open www.yourhost.com/neues-passwort-anfordern, type in your email address and press "Senden"
-* With the password that was sent to you by email you are able to login as a superadmin.
+## Setup security keys
+Open your domain (e.g. www.yourfoodcoop.com) in a browser and follow the steps shown to create secure values for the security keys app.cookieKey, Security.salt and Security.cipherSeed. Set them in custom.config.php
+
+## Create the valid Super Admin account
+* Open http://yourdomain.tld/anmelden in Your browser and register with your personal email address (down below at "Mitgliedskonto erstellen")
+* After the successful registration go to your database (e.g. using Adminer or phpMyAdmin) and open the table "fcs_customers". There is one record (with your email address). Change the field "id_default_group" from 3 to 5 and  the field "active" from 0 to 1.
+* Open http://yourdomain.tld/neues-passwort-anfordern, type in your email address and press "Senden".
+* With the password that was sent to you by email you are able to login as a Super Admin.
+* **Don't forget** to add the Super Admin data to credentials.php.
 
 ## Cronjobs
-* Your provider should support command-line cronjobs.
-* The cronjobs are located in [Console/Command](../blob/master/Console/Command)
-* Example command to run the weekly sending of order lists (e.g. Tuesday 4 am)
-
+Your server / provider must support command-line cronjobs. All possible cronjobs are located in [Console/Command](../blob/master/Console/Command) (e.g. /var/www/foodcoopshop/Console/Command). The jobs are run by the CakePHP engine located in the parent directory (e.g. /var/www/foodcoopshop/Console/cake). A sample crontab running database backup:
 ```
-$ bash Console/cake SendOrderLists
+# For more information see the manual pages of crontab(5) and cron(8)
+SHELL=/bin/bash
+PATH=/var/www/foodcoopshop/Console:/bin:/usr/bin:/usr/local/bin:/sbin:/usr/sbin:/usr/local/sbin
+MAILTO=root
+
+# m h  dom mon dow   command
+43  05  *   *   *    cake BackupDatabase -q
 ```
 
-* There are weekly and monthly cronjobs, the cronjob "SendInvoices" must be called once a month (day 11). Be sure that your provider supports that!
+* `SendOrderLists` sends order lists to manufacturers. Runs once a week (prefered on Wednesday afternoon)
+* `EmailOrderReminder` sends customers an order reminder. Runs once a week (prefered on Monday morning)
+* `CheckCreditBalance` sends customers a payment reminder. Runs as often as prefered (once a week or some days after pay day)
+* `SendInvoices` sends manufacturers invoices to customers. Runs once a month (prefered on day 11)
+* `BackupDatabase` sends database dump to eMail address configured. Runs as often as prefered.
 
-## Unit Tests
-* To run the unit tests, create a second database and add a test database configuration to your database.php. Please read [Cake's testing documentation](http://book.cakephp.org/2.0/en/development/testing.html)
-* The tests can be run using the console or the web interface: www.yourdomain.com/test.php
-* Import [this dump](../blob/develop/Test/test_files/Config/sql/01-test-db-general.sql) into your test database
-* When you run tests that require database access, **both default and test database (in your database.php) need to point to the test database!**
-
-## Compress assets
-If the debug level is set to 0 (production mode), and you made changes to your assets defined in assets_compress.ini, you can rebuild your compressed assets with
-
+Edit the crontab for Your Apache user (e.g. www-data) and add all the cronjobs You need to it:
 ```
-$ bash Console/cake asset_compress build
+me@home:/var/www/foodcoopshop/Console$ sudo crontab -u www-data -e
 ```
+
+**Beware**: cake is not a typical shell command! The -q option MUST BE LAST.
