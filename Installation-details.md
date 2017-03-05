@@ -1,9 +1,25 @@
 ## Installation
-The project's [README.md](../blob/master/README.md) explains the installation.
+This is the installation for using the software "as is". If You want to contribute to this project, please follow the developers installation in the project's [README.md](../blob/master/README.md).
 
 If you have questions please drop me an email: office@foodcoopshop.com (Mario)
 
-## Document Root / Virtual Host
+### Requirements
+* Webserver with root access and cronjobs
+* Apache with mod_rewrite
+* PHP 5.5 or higher (PHP 7 recommended)
+* MySQL 5.4 or higher
+* A domain name registered for You
+* Basic understanding of webserver configuration and server administration
+
+### Demo installation
+There is a [demo installation](https://www.foodcoopshop.com/demo/) already running for You (German only).
+
+### Download latest version to Your server
+The latest stable version is available at https://www.foodcoopshop.com/download. Do not clone from Git.
+
+Download and unpack the ZIP file. Upload the content of the versioned folder to Your server (e.g. using FTP). The destination folder must be accessible to Your Apache Server, but not the Document Root (e.g. /var/www/foodshopcoop).
+
+### Document Root / Virtual Host
 * If you develop on your local machine, your virutal host should end with ".dev". Then, dev environment and correct debug mode are set automtically.
 * The host's document root needs to point to /webroot
 
