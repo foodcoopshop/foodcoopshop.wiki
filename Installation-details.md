@@ -17,7 +17,7 @@ That's too much in depths for You? Look at [this offer](https://www.foodcoopshop
 There is a [demo installation](https://www.foodcoopshop.com/demo/) already running for You (German only). Feel free to test before installation!
 
 ### Download latest version to Your server
-The latest stable version is available at https://www.foodcoopshop.com/download. **Do not clone from Git!**
+The latest stable version is available at https://www.foodcoopshop.com/download. **Do not clone from Git, you will get an unstable develop version!**
 
 Download and unpack the ZIP file. Upload the content of the versioned folder to Your server (e.g. using FTP). The destination folder must be accessible to Your Apache Server, but not the Document Root (e.g. /var/www/foodcoopshop).
 Set the file access rights so that the Apache user (e.g. www-data) owns all files and folders:
