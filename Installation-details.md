@@ -36,7 +36,7 @@ me@home:/etc/apache2/sites-available$ sudo ln 020-foodcoopshop.conf ../sites-ena
 Now use Your favourite editor to edit the new config file 020-foodcoopshop.conf (You must have root rights to edit):
 * Set `ServerAdmin` to a local mail account (e.g. root@localhost)
 * Set `DocumentRoot` to /path/to/webroot (e.g. /var/www/foodcoopshop/webroot)
-* Add a <Directory> section to allow public access and make .htaccess work:
+* Add a `<Directory>` section to allow public access and make .htaccess work:
 ```
     <Directory /var/www/foodcoopshop/webroot>
         Options FollowSymLinks MultiViews
