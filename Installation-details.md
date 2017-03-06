@@ -21,16 +21,16 @@ The latest stable version is available at https://www.foodcoopshop.com/download.
 
 Download and unpack the ZIP file. Upload the content of the versioned folder to Your server (e.g. using FTP). The destination folder must be accessible to Your Apache Server, but not the Document Root (e.g. /var/www/foodcoopshop).
 Set the file access rights so that the Apache user (e.g. www-data) owns all files and folders:
-```
+```bash
 me@home:/var/www$ sudo chown -R www-data:www-data foodcoopshop
 ```
 
 ### Document Root / Virtual Host
 Create a new virtual host in Your Apache configuration. Most common is copying /etc/apache2/sites-available/000-default.conf to 020-foodcoopshop.conf and symlinking it to /etc/apache2/sites-enabled:
 
-```
+```bash
 me@home:/etc/apache2/sites-available$ sudo cp 000-default.conf 020-foodcoopshop.conf
-me@home:/etc/apache2/sites-available$ sudo ln 020-foodcoopshop.conf ../sites-enabled
+me@home:/etc/apache2/sites-available$ sudo ln -sr 020-foodcoopshop.conf ../sites-enabled
 ```
 
 Now use Your favourite editor to edit the new config file 020-foodcoopshop.conf (You must have root rights to edit):
@@ -48,7 +48,7 @@ Now use Your favourite editor to edit the new config file 020-foodcoopshop.conf 
 ```
 
 Then restart the webserver:
-```
+```bash
 me@home:/etc/apache2/sites-available$ sudo service apache2 restart
 ```
 
@@ -105,7 +105,7 @@ MAILTO=root
 * `BackupDatabase` sends database dump to eMail address configured. Runs as often as prefered.
 
 Edit the crontab for Your Apache user (e.g. www-data) and add all the cronjobs You need to it:
-```
+```bash
 me@home:/var/www/foodcoopshop/Console$ sudo crontab -u www-data -e
 ```
 
