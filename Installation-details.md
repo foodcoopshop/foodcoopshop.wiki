@@ -98,8 +98,8 @@ MAILTO=root
 43  05  *   *   *    cake BackupDatabase -q
 ```
 
-* `SendOrderLists` sends order lists to manufacturers. Runs once a week (prefered on Wednesday afternoon)
-* `EmailOrderReminder` sends customers an order reminder. Runs once a week (prefered on Monday morning)
+* `SendOrderLists` sends order lists to manufacturers. Runs once a week (prefered on Wednesday morning)
+* `EmailOrderReminder` sends customers an order reminder. Runs once a week (prefered on Tuesday morning)
 * `CheckCreditBalance` sends customers a payment reminder. Runs as often as prefered (once a week or some days after pay day)
 * `SendInvoices` sends manufacturers invoices to customers. Runs once a month (prefered on day 11)
 * `BackupDatabase` sends database dump to eMail address configured. Runs as often as prefered.
