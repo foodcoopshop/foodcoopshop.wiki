@@ -1,5 +1,8 @@
+### FCS v1.2.x to FCS v1.3
+* replace source code => see bottom of page
+* database migrations are executed automatically - many thanks to [k-pd](https://github.com/k-pd)
+
 ### FCS v1.1.x to FCS v1.2
-* **v1.2 will be released around 21.03.2017**
 * replace source code => see bottom of page
 * the file-based configuration "app.name" and "app.addressForPdf" have moved to database-based configuration and need to be set manually (/admin/configurations)
 * execute the database migration script [v1.2.0.sql](../blob/master/Config/sql/migrations/v1.2.0.sql)
