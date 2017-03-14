@@ -1,4 +1,4 @@
-## Registrierung (Mitglied anlegen) 
+## Registrierung (Mitgliedskono erstellen) 
 
 Jedes Mitglied kann sich selbst registrieren. Dazu auf den Punkt "Anmelden" klicken und unter "Mitgliedskonto erstellen" die E-Mail-Adresse eintragen und den Anweisungen folgen.
 
@@ -15,8 +15,8 @@ Ihr als Foodcoop könnt in den Einstellungen selbst festlegen, ob neu registrier
 
 ## Gruppen
 * **Mitglied**: nur eigene Bestellungen und Daten können eingesehen / geändert werden
-* **Admin**: sie dürfen im FoodCoopShop fremde Bestellungen ändern, Hersteller, Seiten, Blog-Artikel, Slideshow-Bilder, Kategorien und Varianten anlegen und bearbeiten
-* **Superadmin**: haben zusätzlich zu den Admin-Funktionen Zugriff auf die Finanzberichte, die Software-Einstellungen und können Pfand-Ausgleichszahlungen für Hersteller eintragen. Sie können auf das Guthaben-System anderer Mitglieder zugreifen und dort zusätzlich zu den "normalen" Funktionen auch Rückzahlungen tätigen.
+* **Admin**: sie dürfen im FoodCoopShop auch fremde Bestellungen ändern, Hersteller, Seiten, Blog-Artikel, Slideshow-Bilder, Kategorien und Varianten anlegen und bearbeiten
+* **Superadmin**: haben zusätzlich zu den Admin-Funktionen Zugriff auf die Finanzberichte (Übersicht der Guthaben-Aufladungen), die Software-Einstellungen und können Pfand-Ausgleichszahlungen für Hersteller eintragen. Sie haben auf das Guthaben-System anderer Mitglieder Zugriff und können dort zusätzlich zu den "normalen" Funktionen auch Rückzahlungen eintragen.
 
 ## Mitglied löschen
 Falls ein Mitglied nicht mehr mitmachen möchte, kann man es momentan nur deaktivieren, aber nicht löschen. Das Mitglied kann sich dann nicht mehr einloggen.
