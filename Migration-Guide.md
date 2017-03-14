@@ -1,4 +1,5 @@
 ### FCS v1.2.x to FCS v1.3
+* FCS v1.3 will be released around 21.06.2017
 * replace source code => see bottom of page
 * database migrations are executed automatically - many thanks to [k-pd](https://github.com/k-pd)
 
