@@ -1,4 +1,4 @@
-Die hier beschriebenen **Sammelbestellungen** sind ganz normale Bestellungen, die über mehrere Wochen gesammelt werden, und dann an den Hersteller geschickt werden. Das ist sinnvoll für Produkte, die man gut lagern kann, deren Versand teuer ist und die man deswegen nur ein paar Mal im Jahr bestellt.
+Die hier beschriebenen **Sammelbestellungen** sind ganz normale Bestellungen, die allerdings über mehrere Wochen gesammelt werden. Somit erreicht man mehr Mitglieder und die Bestellmenge wird größer. Das ist sinnvoll für Produkte, die man gut lagern kann, deren Versand teuer ist und die man deswegen nur ein paar Mal im Jahr bestellt.
 
 **Der FoodCoopShop ist (noch) nicht optimiert für Sammelbestellungen!** Folgende Hinweise helfen aber, unter gewissen Einschränkungen trotzdem Sammelbestellungen durchzuführen und damit sowohl die Bestell-Funktion als das Guthaben-System vom FoodCoopShop nutzen zu können.
 
