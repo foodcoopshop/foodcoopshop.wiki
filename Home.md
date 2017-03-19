@@ -1,4 +1,4 @@
-![](blob/master/webroot/files/images/logo.jpg?raw=true)
+![](blob/develop/webroot/files/images/logo.jpg?raw=true)
 
 **Welcome to the FoodCoopShop wiki!**
 
