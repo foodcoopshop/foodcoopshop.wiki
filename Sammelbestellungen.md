@@ -1,4 +1,6 @@
-**Der FoodCoopShop ist (noch) nicht optimiert für Sammelbestellungen!** Folgende Punkte helfen aber, unter gewissen Einschränkungen trotzdem Sammelbestellungen durchzuführen.
+Die hier beschriebenen **Sammelbestellungen** sind ganz normale Bestellungen, die über mehrere Wochen gesammelt werden, und dann an den Hersteller geschickt werden. Das ist sinnvoll für Produkte, die man gut lagern kann, deren Versand teuer ist und die man deswegen nur ein paar Mal im Jahr bestellt.
+
+**Der FoodCoopShop ist (noch) nicht optimiert für Sammelbestellungen!** Folgende Hinweise helfen aber, unter gewissen Einschränkungen trotzdem Sammelbestellungen durchzuführen und damit sowohl die Bestell-Funktion als das Guthaben-System vom FoodCoopShop nutzen zu können.
 
 * Falls ihr die Rechnung automatisch an den Hersteller versenden möchtet, müssen alle Bestellungen innerhalb eines Kalendermonats getätigt werden. Es bietet sich hier an, mit der Sammelbestellung an einem 1. des Monats zu starten.
 * Falls keine Rechnung generiert werden soll, bitte unter Hersteller-Optionen "Rechnung monatlich versenden" 0 eingeben. Der Zeitraum der Bestellung ist dann egal.
