@@ -7,8 +7,11 @@ Die hier beschriebenen **Sammelbestellungen** sind ganz normale Bestellungen, di
 * Falls ihr die Rechnung automatisch an den Hersteller versenden möchtet, müssen alle Bestellungen innerhalb eines Kalendermonats getätigt werden. Es bietet sich hier an, mit der Sammelbestellung an einem 1. des Monats zu starten.
 * Falls keine Rechnung generiert werden soll, bitte unter Hersteller-Optionen "Rechnung monatlich versenden" 0 eingeben. Der Zeitraum der Bestellung ist dann egal. Achtung: Die vom Hersteller gestellte Rechnung muss an folgenden Empfänger gerichtet sein: "**An alle Mitglieder der Foodcoop XY laut Bestellliste**" enthalten" (Nicht an den Verein!)
 * Bei "Hersteller-Optionen" folgende Konfiguration verwenden:
-    * Bestell-Listen wöchentlich als PDF versenden? 0 (wenn der Hersteller der Sammelbestellung keine weiteren Produkte zeitgleich anbietet)
-    * Sammelbestellungen möglich? 1 (ermöglicht das Bearbeiten von Preis und Anzahl und das Stornieren von bereits abgeschlossenen Bestellungen)
+    * Bestell-Listen wöchentlich als PDF versenden? **0** (wenn der Hersteller der Sammelbestellung keine weiteren Produkte zeitgleich anbietet)
+    * Sammelbestellungen möglich? **1** - Diese Einstellung hat folgende Auswirkungen:
+    * Bei Preisänderungen, Menge-Änderungen und Stornierungen werden keine Mails an den Hersteller gesendet
+    * Die bestellten Produkte sind unter "Bestellte Artikel" grau hinterlegt. Damit soll gezeigt werden, dass sie nicht in der bestellten Woche zum Abholen sind.
+    * Die Produktpreise können auch bei abgeschlossenen Bestellungen noch geändert werden.
 * In die Artikel-Beschreibung reinschreiben, dass der betreffende Artikel nicht beim nächsten Abholtag geliefert wird, sondern, dass es sich um eine Sammelbestellung handelt. Falls man schon ungefähr weiß, wann geliefert wird, hier auch das voraussichtliche Lieferdatum reinschreiben.
 * Die Sammelbestellung läuft dann z.B. bis zum 20. des Monats, dann wird der Artikel deaktiviert (manuell).
 * Generierung der Bestellliste als PDF (nur möglich, wenn im gewünschten Zeitraum vom gleichen Hersteller nur Artikel bestellbar waren, die in die Sammelbestellung fallen): Unter "Hersteller" den gewünschten Zeitraum einstellen und auf "filtern" klicken, danach auf in der Zeile des betroffenen Herstellers "Bestellliste prüfen" gewünschte PDF anklicken, speichern und selbst per E-Mail versenden.
