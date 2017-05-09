@@ -54,4 +54,13 @@ Unter "Bestellungen" (rechts oben) befindet sich der Button "Neue Sofort-Bestell
 
 ## Produkte bleiben am Ende des Abholtages über - was tun?
 
-Es kann vorkommen, dass am Ende des Abholtages Produkte übrigbleiben. Du kannst unter dem Dropdown Bestellte Artikel / alle Artikel nach diesem Artikel filtern und so herausfinden, wer aller diesen Artikel bestellt hat. Wenn du Glück hast, sind es nur ein paar Leute und du kannst dich erinnern, wer ihn vergessen haben könnte. Unter Mitglieder findest du die Telefonnummern der Mitglieder falls du jemanden anrufen musst.
+Es kann vorkommen, dass am Ende des Abholtages Produkte übrigbleiben. Du kannst unter dem Dropdown Bestellte Artikel / alle Artikel nach diesem Artikel filtern und so herausfinden, wer aller diesen Artikel bestellt hat. Du kannst unter "Bestellte Artikel" auch auf das Produkt klicken, dann wird automatisch danach gefiltert. Wenn du Glück hast, sind es nur ein paar Leute und du kannst dich erinnern, wer ihn vergessen haben könnte. Unter Mitglieder findest du die Telefonnummern der Mitglieder falls du jemanden anrufen musst.
+
+## Produkt ist zwar geliefert, aber von falschem Mitglied mitgenommen worden
+
+In diesem Fall versuche, das Mitglied ausfindig machen, das das Produkt wahrscheinlich falsch mitgenommen hat. Falls das nicht mehr möglich ist, empfehle ich folgende Vorgehensweise:
+
+* Produkt stornieren (mit Hinweis, dass es falsch mitgenommen wurde, aber nachbestellt wird - der Hersteller wird ja per Mail über die Stornierung benachrichtigt)
+* Produkt über Sofort-Bestellung auf eine Vereinskonto nachbestellen. Natürlich muss dazu das Vereinskonto (ein ganz normales Mitgliedskonto) existieren.
+
+So zahlt der Verein, der Bauer bekommt sein Geld und das Mitglied, das das Produkt nicht bekommt, muss nichts zahlen. Außerdem ist am Ende des Jahres ersichtlich (Summe am Mitgliedskonto), wie viel der Verein zu tragen hatte.
