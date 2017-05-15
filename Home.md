@@ -1,1 +1,1 @@
-Moved to (https://foodcoopshop.github.io)[https://foodcoopshop.github.io]
+Moved to [https://foodcoopshop.github.io](https://foodcoopshop.github.io)
